@@ -1,0 +1,9 @@
+autogen_agentchat==0.7.5
+autogen_core==0.7.5
+autogen_ext==0.7.5
+nest_asyncio==1.6.0
+numpy==2.4.1
+openai==2.16.0
+pandas==3.0.0
+pydantic==2.12.5
+tqdm==4.67.1
